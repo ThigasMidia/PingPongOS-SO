@@ -8,7 +8,7 @@
 // Produtor/Consumidor
 
 #include <assert.h>
-#include <stdlib.h>
+//#include <stdlib.h>
 #include "kernel/task.h"
 #include "lib/queue.h"
 #include "lib/pplibc.h"

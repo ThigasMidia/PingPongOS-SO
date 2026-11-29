@@ -8,7 +8,7 @@
 // Implementação do TAD Mapa de objetos
 
 #include <stdio.h>
-#include <stdlib.h>
+////#include <stdlib.h>
 #include "map.h"
 #include "kernel/memory.h"
 

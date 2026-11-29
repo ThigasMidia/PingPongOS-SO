@@ -6,7 +6,7 @@
 // Gerência de filas de mensagens
 
 // Mapa das filas de mensagens no sistema
-#include <stdlib.h>
+////#include <stdlib.h>
 #include <string.h>
 #include "macros.h"
 #include "mqueue.h"

@@ -7,7 +7,7 @@
 // Alocador básico de memória heap.
 
 // somente para a implementação trivial
-#include <stdlib.h>
+////#include <stdlib.h>
 #include "ctx.h"
 #include "lib/pplibc.h"
 
